@@ -1,1 +1,1 @@
-Welcome to the glpi_docker-compose wiki!
+[Тонкая настройка ](tuning.md)
